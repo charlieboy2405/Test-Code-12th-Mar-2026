@@ -1,14 +1,13 @@
 function returnPerson(){
-    return 
-    {
-        firstName:'shrijan',
+    return {
+        firstName:'Shrijan',
         lastName:'Tripathi',
     }
 }
 
-function greetPersion(){
+function greetPerson(){
     const person = returnPerson()
-    console.log(`Hello ${person}`)
+    console.log(`Hello ${person.firstName} ${person.lastName}`)
 }
 
-greetPersion()
+greetPerson()
