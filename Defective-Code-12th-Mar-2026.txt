@@ -1,0 +1,14 @@
+function returnPerson(){
+    return 
+    {
+        firstName:'shrijan',
+        lastName:'Tripathi',
+    }
+}
+
+function greetPersion(){
+    const person = returnPerson()
+    console.log(`Hello ${person}`)
+}
+
+greetPersion()
